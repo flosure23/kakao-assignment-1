@@ -1,0 +1,14 @@
+# IDE / Editor
+.vs/
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+
+# User specified
+/docs/
