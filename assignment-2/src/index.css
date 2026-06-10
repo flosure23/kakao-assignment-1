@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* 1차 과제에서 사용했던 기본 설정이나 폰트 설정 등을 추가할 수 있습니다 */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f4f5f7;
+    color: #333;
+}
